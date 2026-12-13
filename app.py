@@ -39,7 +39,7 @@ def hitung_prioritas(deadline, kesulitan):
     k = fuzzy_kesulitan(kesulitan)
     # Konsekuen hasil training dari Colab (urutan: dekat, sedang, jauh x mudah, sedang, sulit).
     # Kalau Colab dilatih ulang, salin angka "Konsekuen optimal" ke sini.
-    konsekuen = [64.59, 100, 94.7, 59.6, 60.71, 74.68, 23.29, 33.57, 47.95]
+    konsekuen = [65.51, 100, 94.68, 55.34, 61.13, 74.58, 23.32, 33.42, 48.23]
     alpha = [(x, y) for x in (d["dekat"], d["sedang"], d["jauh"])
              for y in (k["mudah"], k["sedang"], k["sulit"])]
     rules = [(x, y, z) for (x, y), z in zip(alpha, konsekuen)]
